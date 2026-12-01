@@ -1,0 +1,1 @@
+var e=1e3,t=1300,n=()=>({id:crypto.randomUUID(),modified:Date.now(),deleted:!1});export{e as n,n as r,t};
