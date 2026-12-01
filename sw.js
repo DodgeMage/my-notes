@@ -1,5 +1,5 @@
 // The build replaces these two values; see vite.config.ts.
-const VERSION = '4b274371c902', FILES = ["assets/index-CeLArPly.css","assets/index-CpNSzv0_.js","icon-180.png","icon-512.png","./","manifest.webmanifest"];
+const VERSION = 'ad18f80613b5', FILES = ["assets/index-CbAIMChR.js","assets/index-CdYiLg2l.css","icon-180.png","icon-512.png","./","manifest.webmanifest"];
 const NAME = 'notes-app-' + VERSION;
 
 self.addEventListener('install', e => e.waitUntil(
