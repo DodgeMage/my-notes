@@ -1,1 +1,0 @@
-export{t as Pdf}from"./doc-2fnC5Oyd.js";
